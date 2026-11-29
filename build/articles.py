@@ -7105,10 +7105,10 @@ ARTICLES = [
     {
         "slug": "why-does-my-cat-meow-at-night",
         "pillar": "cat",
-        "title": "Why Does My Cat Meow at Night — or Excessively? What Works",
+        "title": "Why Does My Cat Meow at Night? Constant & Excessive Fix",
         "url": "/cat/why-does-my-cat-meow-at-night/",
-        "description": "Why does my cat meow at night — or excessively all day? Night calls by sound and age, the evening routine that works, and the illness signs to rule out.",
-        "lede": "A cat yelling at your bedroom door at 3 a.m. is not being difficult. The cause is usually energy, hunger, or a habit you accidentally trained — and the fix is a routine, not a punishment.",
+        "description": "Why does my cat meow at night, excessively, or constantly? Night calls by sound and age, the evening routine that works, and the illness signs to rule out.",
+        "lede": "A cat yelling at your bedroom door at 3 a.m. is not being difficult. The cause is usually energy, hunger, or a habit you accidentally trained — and the fix is a routine, not a punishment. If your cat meows constantly, the same step-by-step solution usually applies.",
         "eyebrow": "CAT CARE",
         "body": """
         <h2>Cats are crepuscular, not nocturnal</h2>
@@ -7186,8 +7186,8 @@ ARTICLES = [
           <tr><td>X-ray or ultrasound if indicated</td><td>Arthritis, abdominal pain, masses</td></tr>
         </table>
 
-        <h2>If it is not only at night: meowing excessively</h2>
-        <p>Some cats do not have a night problem at all — they talk all day, and night is simply the part you cannot sleep through. The distinction matters, because "excessive" meowing has a different list of causes, and the first question is whether the volume is <em>new</em> or lifelong.</p>
+        <h2>If it is not only at night: meowing excessively or constantly</h2>
+        <p>Some cats do not have a night problem at all — they talk all day, and night is simply the part you cannot sleep through. Owners describe this as meowing excessively or constantly, and the distinction matters: "constant" meowing has a different list of causes, and the first question is whether the volume is <em>new</em> or lifelong. The solution below works for both, but the route there depends on that answer.</p>
         <table>
           <tr><th style="text-align:left">Pattern</th><th style="text-align:left">What it usually points to</th><th style="text-align:left">First step</th></tr>
           <tr><td>Has always talked a lot, and the cat is a Siamese, Oriental, Burmese, Tonkinese or Maine Coon</td><td>A breed trait — these lines were bred to be vocal</td><td>Nothing medical. Contain it with routine, not training</td></tr>
@@ -7224,6 +7224,7 @@ ARTICLES = [
             ("Why does my cat meow at the bedroom door every night?", "Usually a trained habit — the meowing has produced attention, food, or an open door. Check that needs are met, then stop responding, and keep a hard play session and a late meal before your bedtime."),
             ("Should I just ignore a cat meowing at night?", "If the behaviour is a learned request and the cat is safe, yes — responding rewards it. But a sudden change in a cat that never called before, especially over age seven, needs a vet check first."),
             ("Why does my cat meow excessively?", "Two different things wear that label. A cat that has always been vocal — Siamese, Oriental, Burmese, Tonkinese and Maine Coon lines especially — is showing a breed trait. A cat that became loud recently, especially over age seven, is more often reporting pain, an overactive thyroid, high blood pressure, failing sight or hearing, or cognitive change. Lifelong and stable is managed with routine; new and recent goes to the vet."),
+            ("Why does my cat meow constantly, and what is the solution?", "Constant meowing is usually either a learned request that keeps getting rewarded or an unmet need — hunger, boredom, or an empty evening. The solution is the same routine used for night calling: two play sessions with the main meal after them, a timed feeder, and no response to the call itself. If the constant calling is new in a cat over seven, rule out thyroid, blood pressure and kidney disease with a vet first."),
             ("Do some cat breeds meow more than others?", "Yes. Siamese and the related Oriental breeds, plus Burmese, Tonkinese and Maine Coon, are the ones owners most often describe as talkative — the trait was selected for. In a cat that has always been like that, it is not a sign of a problem."),
             ("Why is my old cat yowling loudly at night?", "In senior cats, night yowling often signals an overactive thyroid, high blood pressure, kidney disease, joint pain, or cognitive decline. Most causes are treatable — see the vet, and do not dismiss it as old age."),
             ("Why does my cat meow at night but sleep all day?", "Because cats are crepuscular, not nocturnal — their natural peaks are dawn and dusk. A cat left alone all day sleeps through it and then has a full tank of energy at night. The fix is daytime enrichment plus an evening play-and-feed routine."),
