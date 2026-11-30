@@ -1916,7 +1916,7 @@ ARTICLES = [
         "pillar": "best",
         "title": "Best Dog Crate 2026: 5 Picks by Size & Price",
         "url": "/best/dog-crate/",
-        "description": "The 5 best dog crates for 2026 compared: prices, sizes, dividers and failure modes for the MidWest iCrate, Ultima Pro, Amazon Basics, Petmate Sky Kennel and Gunner G1.",
+        "description": "The 5 best dog crates for 2026: prices, sizes, dividers and failure modes for the MidWest iCrate, Ultima Pro, Amazon Basics, Petmate Sky Kennel and Gunner G1.",
         "lede": "Five crates cover almost every dog: a divider wire crate for a puppy, a heavier wire crate for a strong dog, a budget folding crate, an airline plastic crate, and a crash-tested box for serious road miles. Sizes and price bands below.",
         "eyebrow": "REVIEWS",
         "body": """
