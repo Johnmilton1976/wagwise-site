@@ -467,7 +467,8 @@ def article_jsonld(a):
         "mainEntityOfPage": {"@type": "WebPage", "url": DOMAIN + a["url"]},
         "image": DOMAIN + "/assets/og-image-wagwise.png",
         "datePublished": SITE_LAUNCH,
-        "dateModified": SITE_LAUNCH,
+        # Per-article override for genuinely reworked pages; defaults to launch date.
+        "dateModified": a.get("dateModified", SITE_LAUNCH),
     }
     # Machine-readable citations — lets search engines see the provenance of
     # every health claim without parsing the page.
