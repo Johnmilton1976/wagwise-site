@@ -2039,7 +2039,7 @@ ARTICLES = [
             ("Should I put a bed in the crate?", "Yes, once the dog is not chewing it. A flat bed or vet-bed lining is safer than a thick cushion for a puppy that shreds things."),
             ("How do I stop my dog escaping the crate?", "Check the latch first — most escapes are latch failures, not strength. Then look at whether separation anxiety is the real cause, because no crate fixes that."),
             ("Can a crate be too big?", "For a puppy, yes. Too much space lets the puppy toilet in one corner and sleep in another, which undoes house training. Use a divider."),
-            ("Do you earn a commission from these picks?", "If you buy through a link on this page we may earn a commission at no extra cost to you. The picks are ranked by published dimensions, price and known failure modes — never by commission rate."),
+            ("Do you earn a commission from these picks?", "No. There are no affiliate links on this page, and we earn nothing from it. The picks are ranked by published dimensions, price and known failure modes — not by anyone's payout."),
         ],
         "related": ["how-to-crate-train-a-puppy", "best-dog-harness-for-pulling", "how-to-leash-train-a-dog"],
         "sources": [
@@ -2050,7 +2050,9 @@ ARTICLES = [
             ("Merck Veterinary Manual — Behavior of Dogs",
              "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs"),
         ],
-        "disclaimer": "If you buy through a link on this page we may earn a commission at no extra cost to you. Picks are based on published specifications, price bands and common failure modes — not laboratory testing or commission rates.",
+        "disclaimer": "We have no affiliate links on this page and earn nothing from it. Picks are based on published specifications, price bands and common failure modes — not laboratory testing.",
+        "checked": "2026-12-02",
+        "dateModified": "2026-12-02",
     },
 
     {
@@ -7593,7 +7595,7 @@ ABOUT = {
     <h2>Corrections</h2>
     <p>If something here is wrong, out of date, or contradicts the source we cited, tell us and we will fix it and say so. Email <a href="mailto:contact@wagwise.org">contact@wagwise.org</a> with the page address and the source that disagrees. Substantive corrections are reflected in the check date on that guide.</p>
     <h2>How we make money</h2>
-    <p>Some product pages contain affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. Our picks are based on usefulness, never on commission.</p>
+    <p>Some product pages link to retailers so you can check today's prices and specifications. We do not currently earn any commission from these links; if we ever add affiliate links, we will label them as such.</p>
     """,
 }
 
@@ -7650,7 +7652,7 @@ PRIVACY = {
     <p>If analytics are enabled after consent, they are aggregate and privacy-respecting: how many people read a guide, and roughly which country they are in. They are not used to identify individuals, not sold, and not combined with advertising data by us.</p>
 
     <h2>Affiliate links</h2>
-    <p>Some pages link to retailers. If you buy through one of those links we may receive a commission. It never changes the price you pay, and it does not decide what we recommend — commission rates are not a ranking input, and a product that pays us nothing can still be the pick.</p>
+    <p>Some pages link to retailers so readers can check current prices and specifications. We do not currently earn any commission from these links, and receiving one would never decide what we recommend. If we ever add affiliate links, they will be labelled as such.</p>
 
     <h2>Medical disclaimer</h2>
     <p>All content is general information, not veterinary advice. For diagnosis, treatment, or anything urgent, contact a licensed veterinarian. In an emergency, call your nearest animal clinic.</p>
@@ -7717,7 +7719,7 @@ EDITORIAL = {
     <p>If something here is wrong, out of date, or contradicts the source we cited, tell us at <a href="mailto:contact@wagwise.org">contact@wagwise.org</a> with the page address and the source that disagrees. We fix it, move the check date, and note the change. We would rather be correct than defensive.</p>
 
     <h2>How we make money</h2>
-    <p>Some product pages contain affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. Our picks are based on usefulness, never on commission, and we label affiliate links as such.</p>
+    <p>Some product pages link to retailers so readers can check current prices. We do not currently earn commissions from those links; if we ever add affiliate links, we will label them as such.</p>
 
     <h2>WagWise is not a veterinary practice</h2>
     <p>This site is general information, not veterinary advice, diagnosis, or treatment. For anything urgent, medical, or about your specific pet, contact a licensed veterinarian or your nearest animal clinic. In an emergency, do not wait for a website.</p>
